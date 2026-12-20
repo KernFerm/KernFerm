@@ -101,7 +101,8 @@ Full Stack Development
 
 <h2>🐾 Life Outside Coding</h2>
 
-🐶 13 Dogs<br>
+🐶 5 Dogs<br>
+🐶 2 of the 5 dogs are Service Animals<br>
 🐱 2 Cats<br>
 🐹 2 Guinea Pigs<br>
 🐰 1 Rabbit<br>
